@@ -10,4 +10,5 @@ workers_dev = true
 # Worker never runs on any other page.
  routes = [
    { pattern = "www.consentbit.com/index.md", zone_name = "consentbit.com" },
+   { pattern = "www.consentbit.com/contact.md", zone_name = "consentbit.com" }
  ]
