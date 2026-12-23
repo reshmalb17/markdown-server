@@ -1,0 +1,13 @@
+name = "consentbit-markdown"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+
+# Step 1 (test): deploys to https://consentbit-markdown.<your-subdomain>.workers.dev/index.md
+workers_dev = true
+
+# Step 2 (go live): set the www DNS record to "Proxied" (orange cloud) in
+# Cloudflare, then uncomment this and deploy again. Exact path only, so the
+# Worker never runs on any other page.
+ routes = [
+   { pattern = "www.consentbit.com/index.md", zone_name = "consentbit.com" },
+ ]
